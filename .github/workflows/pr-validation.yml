@@ -2,7 +2,7 @@ name: PR Validation — Reaft App
 
 on:
   pull_request:
-    branches: [main, master, develop]
+    branches: [main, transfer-dev]
     paths:
       - "Reaft-app/**"
       - ".github/workflows/pr-validation.yml"
